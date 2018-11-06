@@ -1,5 +1,4 @@
 1. [Getting started with Redux](https://egghead.io/courses/getting-started-with-redux), Egghead, by Dan Abramov
-2. [Building React Applications with Idiomatic Redux](https://egghead.io/courses/building-react-applications-with-
-idiomatic-redux), Egghead, by Dan Abramov
+2. [Building React Applications with Idiomatic Redux](https://egghead.io/courses/building-react-applications-with-idiomatic-redux), Egghead, by Dan Abramov
 3. [Formik tutorial](https://www.youtube.com/watch?v=yNiJkjEwmpw), Youtube, by Andrew Mead
 
