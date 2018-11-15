@@ -12,6 +12,8 @@
 2. [Formik tutorial](https://www.youtube.com/watch?v=yNiJkjEwmpw), Youtube, by Andrew Mead
 3. [Classnames](https://www.npmjs.com/package/classnames)
 Plugin to manipulate classes
+4. (Style Notes /Table/ )[https://material-ui.com/customization/overrides/#overriding-with-classes]
+
 ----------
 ## Video 
 
