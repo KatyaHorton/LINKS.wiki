@@ -10,7 +10,7 @@
 
 1. [Drag and Drop File Uploads in React with react-dropzone](https://alligator.io/react/react-dropzone/)
 2. [Formik tutorial](https://www.youtube.com/watch?v=yNiJkjEwmpw), Youtube, by Andrew Mead
-3. [classnames](https://www.npmjs.com/package/classnames)
+3. [Classnames](https://www.npmjs.com/package/classnames)
 Plugin to manipulate classes
 ----------
 ## Video 
