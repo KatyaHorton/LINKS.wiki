@@ -3,13 +3,15 @@
 ## Video Tutorials
 1. [Getting started with Redux](https://egghead.io/courses/getting-started-with-redux), Egghead, by Dan Abramov
 2. [Building React Applications with Idiomatic Redux](https://egghead.io/courses/building-react-applications-with-idiomatic-redux), Egghead, by Dan Abramov
-3. [Formik tutorial](https://www.youtube.com/watch?v=yNiJkjEwmpw), Youtube, by Andrew Mead
 
 -----------
 
-## Documentation/ Written Tutorials
+## Plugins
 
-[Drag and Drop File Uploads in React with react-dropzone](https://alligator.io/react/react-dropzone/)
+1. [Drag and Drop File Uploads in React with react-dropzone](https://alligator.io/react/react-dropzone/)
+2. [Formik tutorial](https://www.youtube.com/watch?v=yNiJkjEwmpw), Youtube, by Andrew Mead
+3. [classnames](https://www.npmjs.com/package/classnames)
+Plugin to manipulate classes
 ----------
 ## Video 
 
