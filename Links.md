@@ -3,6 +3,8 @@
 ## Video Tutorials
 1. [Getting started with Redux](https://egghead.io/courses/getting-started-with-redux), Egghead, by Dan Abramov
 2. [Building React Applications with Idiomatic Redux](https://egghead.io/courses/building-react-applications-with-idiomatic-redux), Egghead, by Dan Abramov
+3. [Material UI tutorial](https://www.youtube.com/watch?v=xm4LX5fJKZ8&list=PLcCp4mjO-z98WAu4sd0eVha1g-NMfzHZk), Youtube, Code Realm
+
 
 -----------
 
