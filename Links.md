@@ -8,7 +8,7 @@
 
 -----------
 
-## Plugins
+## React Plugins
 
 1. [Drag and Drop File Uploads in React with react-dropzone](https://alligator.io/react/react-dropzone/)
 2. [Formik tutorial](https://www.youtube.com/watch?v=yNiJkjEwmpw), Youtube, by Andrew Mead
@@ -18,6 +18,13 @@ Plugin to manipulate classes
 Style for Material UI
 
 ----------
+
+## React Native Plugins
+
+1. [View more text](https://www.npmjs.com/package/react-native-view-more-text)
+
+-----------
+
 ## Video 
 
 1. [React Today and Tomorrow and 90% Cleaner React With Hooks](https://www.youtube.com/watch?reload=9&v=dpw9EHDh2bM), Youtube, React Conf, including Dan Abramov
