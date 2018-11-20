@@ -21,7 +21,8 @@ Style for Material UI
 
 ## React Native Plugins
 
-1. [View more text](https://www.npmjs.com/package/react-native-view-more-text)
+1. [View more text](https://www.npmjs.com/package/react-native-view-more-text), allows to view/hide large texts.
+2. [Native Elements](https://www.npmjs.com/package/react-native-elements), add buttons, profile pics, etc.
 
 -----------
 
