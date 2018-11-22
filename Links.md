@@ -23,7 +23,7 @@ Style for Material UI
 
 1. [View more text](https://www.npmjs.com/package/react-native-view-more-text), allows to view/hide large texts.
 2. [Native Elements](https://www.npmjs.com/package/react-native-elements), add buttons, profile pics, etc.
-
+3. [Collapsible](https://github.com/oblador/react-native-collapsible)
 -----------
 
 ## Video 
