@@ -30,3 +30,10 @@ Style for Material UI
 ## Video 
 
 1. [React Today and Tomorrow and 90% Cleaner React With Hooks](https://www.youtube.com/watch?reload=9&v=dpw9EHDh2bM), Youtube, React Conf, including Dan Abramov
+
+
+-----------
+
+## Links
+
+1. [DropDown Select Alternatives](https://medium.com/@kollinz/dropdown-alternatives-for-better-mobile-forms-53e40d641b53)
