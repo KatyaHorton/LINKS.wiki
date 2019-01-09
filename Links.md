@@ -25,6 +25,7 @@ Style for Material UI
 2. [Native Elements](https://www.npmjs.com/package/react-native-elements), add buttons, profile pics, etc.
 3. [Collapsible](https://github.com/oblador/react-native-collapsible)
 4. [Radio Group](https://www.npmjs.com/package/react-native-simple-radio-button)
+5. [react-native-multi-slider](https://www.npmjs.com/package/@ptomasroos/react-native-multi-slider)
 -----------
 
 ## Video 
