@@ -39,3 +39,4 @@ Style for Material UI
 
 1. [DropDown Select Alternatives](https://medium.com/@kollinz/dropdown-alternatives-for-better-mobile-forms-53e40d641b53)
 2. [How to integrate Tabs Navigation, Drawer Navigation and Stack Navigation together in React Navigation v2](https://readybytes.in/blog/how-to-integrate-tabs-navigation-drawer-navigation-and-stack-navigation-together-in-react-navigation-v2)
+3. [React Fragment, end of <div> ;) ](https://getstream.io/blog/react-fragments/)
