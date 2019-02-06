@@ -26,6 +26,7 @@ Style for Material UI
 3. [Collapsible](https://github.com/oblador/react-native-collapsible)
 4. [Radio Group](https://www.npmjs.com/package/react-native-simple-radio-button)
 5. [react-native-multi-slider](https://www.npmjs.com/package/@ptomasroos/react-native-multi-slider)
+6. [react-native-snap-carousel](https://www.npmjs.com/package/@bam.tech/react-native-snap-carousel)
 -----------
 
 ## Video 
