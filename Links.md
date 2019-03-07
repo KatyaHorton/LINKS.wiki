@@ -43,3 +43,4 @@ Style for Material UI
 3. [React Fragment, end of <div> ;) ](https://getstream.io/blog/react-fragments/)
 4. [Regex 101](https://regex101.com/)
 5. [Make parts of PNG transparent][https://onlinepngtools.com/create-transparent-png]
+6. [Create Gradient][http://patorjk.com/gradient-image-generator/]
