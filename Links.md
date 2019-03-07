@@ -42,5 +42,5 @@ Style for Material UI
 2. [How to integrate Tabs Navigation, Drawer Navigation and Stack Navigation together in React Navigation v2](https://readybytes.in/blog/how-to-integrate-tabs-navigation-drawer-navigation-and-stack-navigation-together-in-react-navigation-v2)
 3. [React Fragment, end of <div> ;) ](https://getstream.io/blog/react-fragments/)
 4. [Regex 101](https://regex101.com/)
-5. [Make parts of PNG transparent][https://onlinepngtools.com/create-transparent-png]
-6. [Create Gradient][http://patorjk.com/gradient-image-generator/]
+5. [Make parts of PNG transparent](https://onlinepngtools.com/create-transparent-png)
+6. [Create Gradient](http://patorjk.com/gradient-image-generator/)
