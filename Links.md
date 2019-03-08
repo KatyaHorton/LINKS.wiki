@@ -16,6 +16,7 @@
 Plugin to manipulate classes
 4. [Style, Material UI](https://material-ui.com/customization/overrides/#overriding-with-classes)
 Style for Material UI
+5. [Shadows for Android React Native](https://www.npmjs.com/package/react-native-shadow), 
 
 ----------
 
