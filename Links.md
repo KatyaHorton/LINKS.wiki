@@ -16,7 +16,7 @@
 Plugin to manipulate classes
 4. [Style, Material UI](https://material-ui.com/customization/overrides/#overriding-with-classes)
 Style for Material UI
-5. [Shadows for Android React Native](https://www.npmjs.com/package/react-native-shadow), 
+5. [Material UI DATE PICKERS](https://material-ui-pickers.dev/api/datepicker), 
 
 ----------
 
@@ -28,6 +28,7 @@ Style for Material UI
 4. [Radio Group](https://www.npmjs.com/package/react-native-simple-radio-button)
 5. [react-native-multi-slider](https://www.npmjs.com/package/@ptomasroos/react-native-multi-slider)
 6. [react-native-snap-carousel](https://www.npmjs.com/package/@bam.tech/react-native-snap-carousel)
+7. [Shadows for Android React Native](https://www.npmjs.com/package/react-native-shadow), 
 -----------
 
 ## Video 
