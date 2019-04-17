@@ -46,3 +46,22 @@ Style for Material UI
 4. [Regex 101](https://regex101.com/)
 5. [Make parts of PNG transparent](https://onlinepngtools.com/create-transparent-png)
 6. [Create Gradient](http://patorjk.com/gradient-image-generator/)
+
+-----------
+
+## VS Code extensions
+
+1. Debugger for Chrome
+2. Docker
+3. DotENV
+4. ESLint
+5. GitLens
+6. Prettier
+7. React Native Tools
+
+-----------
+
+## Chrome extensions
+
+1. Redux Dev Tools
+2. React Dev Tools
