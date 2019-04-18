@@ -46,6 +46,7 @@ Style for Material UI
 4. [Regex 101](https://regex101.com/)
 5. [Make parts of PNG transparent](https://onlinepngtools.com/create-transparent-png)
 6. [Create Gradient](http://patorjk.com/gradient-image-generator/)
+7. [Article about Grid](https://medium.freecodecamp.org/css-grid-the-beginners-guide-45998e6f6b8)
 
 -----------
 
