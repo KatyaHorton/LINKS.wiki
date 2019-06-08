@@ -1,4 +1,6 @@
 ----------
+Great application design is all about confidence.
+----------
 
 ## Video Tutorials
 1. [Getting started with Redux](https://egghead.io/courses/getting-started-with-redux), Egghead, by Dan Abramov
