@@ -65,9 +65,32 @@ Style for Material UI
 6. Prettier
 7. React Native Tools
 
+
+
+
 -----------
+
+Test 
+
+Red Green Refactor cycle: 
+
+1. Write test and run it, make sure it does not pass :)
+2. Write implementation, looking at the errors, step by step
+3. Write 'beforeEach' functions, so we can remove repeated code
+
+1. Jasmine 
+2.Jest 
+
+
+
 
 ## Chrome extensions
 
 1. Redux Dev Tools
 2. React Dev Tools
+
+
+1. Circle CI
+2. REST API
+3. Webpack
+4. Firebase ?!
